@@ -79,7 +79,7 @@ A modern, full-stack food ordering platform built with Spring Boot and React, fe
 FoodOrderingSystem/
 ├── Source/
 │   ├── backend-spring-boot/          # Spring Boot backend
-│   │   ├── src/main/java/com/zosh/
+│   │   ├── src/main/java/com/foodordering/
 │   │   │   ├── config/              # Configuration classes
 │   │   │   ├── controller/          # REST API controllers
 │   │   │   ├── domain/              # Enums and constants
